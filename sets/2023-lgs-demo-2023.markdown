@@ -1,0 +1,17 @@
+---
+layout: set
+title: "LGS Demo 2023 (DEMO23)"
+date: 2023-07-31 00:00:00 +0000
+categories: sets
+permalink: DEMO23_(set)
+# image: /assets/images/sets/DEMO23/box.png
+---
+<!-- {% include image.html url="/assets/images/sets/DEMO23/box.png" description="LGS Demo 2023 product image." max-width="600px" %} -->
+
+LGS Demo 2023 released on July 31st 2023.
+
+## Set list
+
+Cards in this set are prefixed `DEMO23`.
+
+{% include templates/DEMO23.html %}

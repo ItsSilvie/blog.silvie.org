@@ -1,0 +1,17 @@
+---
+layout: set
+title: ".asphodel/paradise: Pantheon (PRDP)"
+date: 2026-08-20 00:00:00 +0000
+categories: sets
+permalink: PRDP_(set)
+# image: /assets/images/sets/PRDP/box.png
+---
+<!-- {% include image.html url="/assets/images/sets/PRDP/box.png" description=".asphodel/paradise: Pantheon product image." max-width="600px" %} -->
+
+.asphodel/paradise: Pantheon released on August 20th 2026 alongside [.asphodel/paradise Starter Decks](/PRDSD_(set)), [.asphodel/paradise Grimoire](/PRDG_(set)), [.asphodel/paradise First Edition](/PRD-1st_(set)), [.asphodel/paradise Draft Pack](/PRDDP_(set)) and [.asphodel/paradise](/PRD_(set)).
+
+## Set list
+
+Cards in this set are prefixed `PRDP`.
+
+{% include templates/PRDP.html %}
