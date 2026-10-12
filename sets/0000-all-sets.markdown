@@ -11,6 +11,7 @@ image: /assets/images/sets/000-all-sets/thumbnail.png
 
 Prefix | Name | Release
 :-- | :-- | :--
+DTR Alter | [Distorted Reflections Alter Edition](/DTR-Alter_(set)) | October 15th 2026
 PRD | [.asphodel/paradise](/PRD_(set)) | August 20th 2026
 PRD 1st | [.asphodel/paradise First Edition](/PRD-1st_(set)) | August 20th 2026
 PRDG | [.asphodel/paradise Grimoire](/PRDG_(set)) | August 20th 2026
