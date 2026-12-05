@@ -11,6 +11,9 @@ image: /assets/images/sets/000-all-sets/thumbnail.png
 
 Prefix | Name | Release
 :-- | :-- | :--
+CBL | [.asphodel/cantabile](/CBL_(set)) | December 11th 2026
+CBL 1st | [.asphodel/cantabile First Edition](/CBL-1st_(set)) | December 11th 2026
+CBLOS | [.asphodel/cantabile: Opus Spotlights](/CBLOS_(set)) | December 11th 2026
 DTR Alter | [Distorted Reflections Alter Edition](/DTR-Alter_(set)) | October 15th 2026
 PRD | [.asphodel/paradise](/PRD_(set)) | August 20th 2026
 PRD 1st | [.asphodel/paradise First Edition](/PRD-1st_(set)) | August 20th 2026
@@ -45,6 +48,9 @@ DOAp | [Dawn of Ashes Prelude](/DOAp_(set)) | January 1st 2023
 
 Prefix | Name | Release
 :-- | :-- | :--
+CBLP | [.asphodel/cantabile: Pantheon](/CBLP_(set)) | December 11th 2026
+PD-HMO | [Pantheon Deck Hemomancer](/PD-HMO_(set)) | December 11th 2026
+PD-SKY | [Pantheon Deck Sky’s Cantatrice](/PD-SKY_(set)) | December 11th 2026
 PRDP | [.asphodel/paradise: Pantheon](/PRDP_(set)) | August 20th 2026
 RDOP | [Radiant Origins: Pantheon](/RDOP_(set)) | April 2nd 2026
 RDOPD | [Radiant Origins Pantheon Decks](/RDOPD_(set)) | April 2nd 2026
@@ -67,6 +73,7 @@ EVP | [Event Packs](/EVP_(set)) | March 31st 2023
 
 Prefix | Name | Release
 :-- | :-- | :--
+CBLEVP | [.asphodel/cantabile Event Pack](/CBLEVP_(set)) | December 11th 2026
 PRDEVP | [.asphodel/paradise Event Pack](/PRDEVP_(set)) | August 5th 2026
 RDOEVP | [Radiant Origins Event Pack](/RDOEVP_(set)) | April 2nd 2026
 P26 | [Promotional 2026](/P26_(set)) | February 20th 2026
@@ -83,6 +90,8 @@ P22 | [Promotional 2022](/P22_(set)) | June 30th 2022
 
 Prefix | Name | Release
 :-- | :-- | :--
+ReC-MST | [<img class="image-element" src="https://img.silvie.org/misc/elements/norm.png" alt="NORM element" /><img class="image-element" src="https://img.silvie.org/misc/elements/water.png" alt="WATER element" /><img class="image-element" src="https://img.silvie.org/misc/elements/exalted.png" alt="EXALTED element" /><img class="image-element" src="https://img.silvie.org/misc/elements/neos.png" alt="NEOS element" /><br>Re:Collection Master Directive](/ReC-MST_(set)) | December 11th 2026
+ReC-SKY | [<img class="image-element" src="https://img.silvie.org/misc/elements/norm.png" alt="NORM element" /><img class="image-element" src="https://img.silvie.org/misc/elements/wind.png" alt="WIND element" /><img class="image-element" src="https://img.silvie.org/misc/elements/arcane.png" alt="ARCANE element" /><img class="image-element" src="https://img.silvie.org/misc/elements/exalted.png" alt="EXALTED element" /><br>Re:Collection Sky's Cantatrice](/ReC-SKY_(set)) | December 11th 2026
 PRDSD | [<img class="image-element" src="https://img.silvie.org/misc/elements/norm.png" alt="NORM element" /><img class="image-element" src="https://img.silvie.org/misc/elements/fire.png" alt="FIRE element" /><img class="image-element" src="https://img.silvie.org/misc/elements/water.png" alt="WATER element" /><img class="image-element" src="https://img.silvie.org/misc/elements/arcane.png" alt="ARCANE element" /><img class="image-element" src="https://img.silvie.org/misc/elements/exalted.png" alt="EXALTED element" /><img class="image-element" src="https://img.silvie.org/misc/elements/exia.png" alt="EXIA element" /><br>.asphodel/paradise Starter Decks](/PRDSD_(set)) | August 20th 2026
 ReC-AUR | [<img class="image-element" src="https://img.silvie.org/misc/elements/norm.png" alt="NORM element" /><img class="image-element" src="https://img.silvie.org/misc/elements/water.png" alt="WATER element" /><img class="image-element" src="https://img.silvie.org/misc/elements/exalted.png" alt="EXALTED element" /><img class="image-element" src="https://img.silvie.org/misc/elements/luxem.png" alt="LUXEM element" /><br>Re:Collection Aurelian Regent](/ReC-AUR_(set)) | April 2nd 2026
 ReC-BRV | [<img class="image-element" src="https://img.silvie.org/misc/elements/norm.png" alt="NORM element" /><img class="image-element" src="https://img.silvie.org/misc/elements/water.png" alt="WATER element" /><img class="image-element" src="https://img.silvie.org/misc/elements/crux.png" alt="CRUX element" /><br>Re:Collection Brilliant Vestige](/ReC-BRV_(set)) | December 5th 2025
